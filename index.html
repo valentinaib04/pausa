@@ -1,0 +1,315 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAUSA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <a href="#inicio" class="header__logo">
+      <img src="img/logob.png" alt="PAUSA">
+    </a>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">¿Quiénes somos?</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero__texto">
+        <h1>¿Cuándo deja de ser un <span class="resaltado">juego</span>?</h1>
+        <p>
+          No siempre es fácil reconocer cuándo el juego deja de ser un
+          entretenimiento. La ludopatía también es un problema real.
+          Informate, reconocé las señales y pedí ayuda.
+        </p>
+        <button type="button" class="boton" data-abrir-modal>Crear mi cuenta</button>
+      </div>
+
+      <div class="hero__foto">
+        <img src="img/portada.png"
+             alt="Grupo de personas conversando y riéndose en una reunión">
+      </div>
+
+      <svg class="hero__onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,120 C360,100 720,0 1060,6 C1250,10 1380,40 1440,70 L1440,120 Z" />
+      </svg>
+      <svg class="hero__onda hero__onda--crema" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,120 C360,100 720,0 1060,6 C1250,10 1380,40 1440,70 L1440,120 Z" />
+      </svg>
+    </section>
+
+    <!-- ===== QUÉ ES LA LUDOPATÍA ===== -->
+    <section class="info" id="que-es">
+      <h2 class="titulo-seccion">Qué es la ludopatía y cuáles son sus consecuencias</h2>
+
+      <p class="info__texto">
+        La ludopatía es un trastorno relacionado con el juego en el que la
+        persona pierde el control sobre la conducta de apostar, incluso cuando
+        esto comienza a generar consecuencias negativas en su vida.
+        Afectando principalmente a su
+      </p>
+
+      <div class="consecuencias">
+        <article class="consecuencia">
+          <img src="img/porcentaje.png" alt="" class="consecuencia__icono">
+          <h3>Economía</h3>
+          <p>Gastos, deudas y dificultades económicas.</p>
+          <span class="consecuencia__numero">01</span>
+        </article>
+
+        <article class="consecuencia">
+          <img src="img/contacto.png" alt="" class="consecuencia__icono">
+          <h3>Vínculos</h3>
+          <p>Conflictos familiares y sociales</p>
+          <span class="consecuencia__numero">02</span>
+        </article>
+
+        <article class="consecuencia">
+          <img src="img/manoc.png" alt="" class="consecuencia__icono">
+          <h3>Bienestar</h3>
+          <p>Malestar emocional y preocupación</p>
+          <span class="consecuencia__numero">03</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== BANDA VERDE ===== -->
+    <div class="banda" aria-hidden="true"></div>
+
+    <!-- ===== SEÑALES DE ALERTA ===== -->
+    <section class="senales" id="senales">
+      <h2 class="titulo-seccion">Señales de alerta</h2>
+
+      <ul class="senales__lista">
+        <li class="tarjeta-senal">
+          <img src="img/cerebro.png" alt="" class="tarjeta-senal__icono">
+          <p>Incapacidad para detenerse o reducir el tiempo y el dinero invertido en casinos.</p>
+        </li>
+
+        <li class="tarjeta-senal">
+          <img src="img/manomon.png" alt="" class="tarjeta-senal__icono">
+          <p>Apostar nuevamente creyendo irracionalmente que recuperará lo perdido</p>
+        </li>
+
+        <li class="tarjeta-senal">
+          <img src="img/sonrisa.png" alt="" class="tarjeta-senal__icono">
+          <p>Utilizar el juego para escapar de emociones negativas y problemas cotidianos.</p>
+        </li>
+
+        <li class="tarjeta-senal">
+          <img src="img/ojo.png" alt="" class="tarjeta-senal__icono">
+          <p>Ocultar a familiares y amigos la frecuencia del juego y las deudas.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== QUIÉNES SOMOS ===== -->
+    <section class="nosotros" id="quienes-somos">
+      <h2 class="nosotros__logo">
+        <img src="img/logov.png" alt="¿Quiénes somos? PAUSA">
+      </h2>
+
+      <div class="nosotros__contenido">
+        <div class="collage">
+          <img src="img/pausa1.png" alt="Grupo de personas conversando en ronda" class="collage__foto">
+          <img src="img/pausa2.png" alt="Personas sentadas en círculo en una reunión" class="collage__foto">
+          <img src="img/pausa3.png" alt="Jóvenes conversando y apoyándose entre sí" class="collage__foto">
+        </div>
+
+        <div class="nosotros__texto">
+          <p>
+            <strong>PAUSA</strong> es un centro de ayuda y orientación para
+            personas que tienen dificultades para controlar el juego y las
+            apuestas online, así como para sus familiares y personas cercanas.
+          </p>
+          <p>
+            Con más de 3 años de experiencia, trabajamos para informar,
+            concientizar y acompañar a quienes atraviesan situaciones
+            relacionadas con el juego problemático. A través de la orientación
+            y herramientas de prevención, buscamos ayudar a reconocer conductas
+            de riesgo, recuperar el control y construir hábitos más saludables.
+          </p>
+        </div>
+      </div>
+
+      <ul class="datos">
+        <li class="dato">
+          <p class="dato__numero">3+</p>
+          <p class="dato__texto">Años de experiencia</p>
+        </li>
+        <li class="dato">
+          <p class="dato__numero">500+</p>
+          <p class="dato__texto">Personas acompañadas</p>
+        </li>
+        <li class="dato">
+          <p class="dato__numero">24/7</p>
+          <p class="dato__texto">Acceso a información y recursos digitales</p>
+        </li>
+        <li class="dato">
+          <p class="dato__numero">100%</p>
+          <p class="dato__texto">Compromiso con la prevención</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== ESTAMOS ACÁ / QUÉ TE OFRECEMOS ===== -->
+    <section class="ayuda">
+      <div class="ayuda__escuchar">
+        <h2>Estamos acá para escucharte</h2>
+        <p>
+          Sabemos que el primer paso puede ser difícil. En <strong>PAUSA</strong>
+          queremos ofrecerte un espacio seguro, de confianza y sin prejuicios.
+          Estamos para acompañarte, orientarte y ayudarte a encontrar el camino
+          para recuperar el control. No tenés que hacerlo solo.
+        </p>
+      </div>
+
+      <div class="ayuda__ofrecemos">
+        <h2>¿Qué te ofrecemos?</h2>
+
+        <article class="servicio">
+          <img src="img/click.png" alt="" class="servicio__icono">
+          <div>
+            <h3>Prevención</h3>
+            <p>Reconocé señales de alerta y conductas de riesgo.</p>
+          </div>
+        </article>
+
+        <article class="servicio">
+          <img src="img/clip.png" alt="" class="servicio__icono">
+          <div>
+            <h3>Test de autoevaluación</h3>
+            <p>Evaluá tus hábitos de juego.</p>
+          </div>
+        </article>
+
+        <article class="servicio">
+          <img src="img/mano.png" alt="" class="servicio__icono">
+          <div>
+            <h3>Red de ayuda y acompañamiento</h3>
+            <p>Encontrá apoyo para vos y tu familia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== REGISTRATE ===== -->
+    <section class="registro">
+      <img src="img/registro.png" alt="Personas reunidas en un salón durante una charla" class="registro__foto">
+
+      <div class="registro__texto">
+        <h2>Registrate y recibí orientación</h2>
+        <p>Completá tus datos y empezá a recibir nuestro apoyo</p>
+        <button type="button" class="boton" data-abrir-modal>Crear mi cuenta</button>
+        <p class="registro__aviso">
+          <img src="img/candado.png" alt="">
+          Tu información será tratada con confidencialidad
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIOS ===== -->
+    <section class="testimonios" id="testimonios">
+      <h2 class="titulo-seccion">¿Qué dicen nuestros usuarios?</h2>
+
+      <div class="testimonios__lista">
+        <article class="testimonio">
+          <img src="img/martina.png" alt="Foto de Martina" class="testimonio__foto">
+          <h3>Martina</h3>
+          <p>Me ayudó a darme cuenta de que necesitaba cambiar mis hábitos y buscar ayuda</p>
+        </article>
+
+        <article class="testimonio">
+          <img src="img/tomas.png" alt="Foto de Tomás" class="testimonio__foto">
+          <h3>Tomás</h3>
+          <p>Encontré información y herramientas que me ayudaron a entender mejor lo que estaba pasando.</p>
+        </article>
+
+        <article class="testimonio">
+          <img src="img/agustina.png" alt="Foto de Agustina" class="testimonio__foto">
+          <h3>Agustina</h3>
+          <p>Pude hablar con mi familia y entender que no tenía que enfrentar esto en soledad</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contacto">
+
+    <div class="footer__marca">
+      <img src="img/logob.png" alt="PAUSA">
+      <p>Informar. Acompañar. Prevenir.<br>PAUSA © 2026</p>
+    </div>
+
+    <nav class="footer__bloque" aria-label="Navegación del pie de página">
+      <h2>Navegación</h2>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">¿Qué es Pausa?</a></li>
+        <li><a href="#contacto">Cómo pedir ayuda</a></li>
+        <li><a href="#contacto">Recursos</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__bloque">
+      <h2>Contacto</h2>
+      <p><img src="img/mail.png" alt="Correo"> <a href="mailto:Pausaong@gmail.com">Pausaong@gmail.com</a></p>
+      <p><img src="img/telefono.png" alt="Teléfono"> <a href="tel:+5491100000000">54 9 11 0000-0000</a></p>
+    </div>
+
+    <div class="footer__bloque">
+      <h2>Seguinos</h2>
+      <img src="img/redes.png" alt="Instagram, YouTube, TikTok y Facebook">
+      <p><strong>Recursos de asistencia · Contactanos</strong></p>
+    </div>
+
+  </footer>
+
+  <!-- ===== POP UP DE REGISTRO ===== -->
+  <dialog class="modal" id="modal-registro" aria-labelledby="modal-titulo">
+    <div class="modal__caja">
+
+      <div class="modal__logo">
+        <img src="img/logob.png" alt="PAUSA">
+      </div>
+
+      <button type="button" class="modal__cerrar" aria-label="Cerrar" data-cerrar-modal>×</button>
+
+      <h2 id="modal-titulo">¡Recibí tu ayuda!</h2>
+      <p>Completá con los datos correspondientes</p>
+
+      <form class="modal__form">
+        <label class="solo-lector" for="campo-nombre">Nombre</label>
+        <input type="text" id="campo-nombre" name="nombre" placeholder="Nombre" required>
+
+        <label class="solo-lector" for="campo-correo">Correo electrónico</label>
+        <input type="email" id="campo-correo" name="correo" placeholder="Correo electrónico" required>
+
+        <button type="submit" class="modal__enviar">Enviar</button>
+        <p class="modal__mensaje" role="status"></p>
+      </form>
+
+    </div>
+  </dialog>
+
+</body>
+</html>
